@@ -32,6 +32,7 @@ Tested on the author's unit. The command set was checked line by line against th
 | [`downloads/pcb_smd_revC/`](downloads/pcb_smd_revC/) | **HC-TFT rev. C** (SMD, JLCPCB assembly Bottom side, 51 parts): `HC-TFT_gerbers.zip`, `HC-TFT_JLCPCB_BOM.csv`, `HC-TFT_JLCPCB_CPL.csv`, `HC-TFT_hand_solder.csv` |
 | [`downloads/pcb_tht_revB/`](downloads/pcb_tht_revB/) | **HC-TFT-T rev. B** (through-hole, solder it yourself): Gerber zip; optional JLCPCB BOM/CPL |
 | [`downloads/stl/`](downloads/stl/) | Enclosure to print: `front`, `back_cover`, `joystick_cover`, `foot_pad` (×2), `joystick_template`; `tht/` for the through-hole board |
+| [`downloads/firmware/`](downloads/firmware/) | **Ready-to-flash firmware v1.0** for the ESP32 DevKit: 3.5″ ILI9488 and 2.8″ ILI9341 builds, complete image at `0x0` or application at `0x10000`, checksums, [how to flash](downloads/firmware/README.md) (browser or esptool) |
 | [`downloads/PARTS_LIST.md`](downloads/PARTS_LIST.md) | Every part with requirements, links, indicative prices; wiring table; printing settings |
 | [`img/`](img/) | Annotated board renders (what plugs where), PCB renders, STL renders; [`img/enclosure/`](img/enclosure/): the enclosure part by part and assembled |
 
